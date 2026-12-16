@@ -1,0 +1,14 @@
+{
+  "name": "baryshevo-2.0",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Демонстрационная версия современного сайта администрации Барышевского сельсовета (Новосибирская область). Статический сайт для GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && echo 'Откройте docs/index.html или используйте любой статический сервер'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
